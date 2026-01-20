@@ -1,0 +1,5 @@
+python-telegram-bot
+anyio>=4.2.0
+sniffio>=1.3.0
+python-dotenv
+flask
