@@ -5,7 +5,7 @@ import database
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(
-        "👋 Welcome to FKC Trophy Bot!"
+        "👋 Welcome!"
     )
 
 def extract_target_user(update: Update) -> tuple[User | None, str]:
